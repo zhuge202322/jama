@@ -32,6 +32,9 @@ export function Footer() {
             <li>
               <Link href="/contact">Contact</Link>
             </li>
+            <li>
+              <Link href="/application">Refund</Link>
+            </li>
           </ul>
         </div>
 

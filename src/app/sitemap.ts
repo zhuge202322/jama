@@ -10,6 +10,7 @@ const routes = [
   "/about",
   "/faq",
   "/contact",
+  "/application",
   "/privacy",
   "/terms",
 ];
